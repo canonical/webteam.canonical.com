@@ -97,7 +97,7 @@ def get_blogs():
         if "values" in row and row["values"][0]:
             blog = {}
             for column_index in range(len(COLUMNS)):
-                (column, type) = COLUMNS[column_index]
+                column, type = COLUMNS[column_index]
                 blog[column] = get_value_row(
                     (
                         row["values"][column_index]
