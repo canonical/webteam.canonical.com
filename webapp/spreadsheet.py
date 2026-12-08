@@ -4,7 +4,6 @@ import tempfile
 from googleapiclient.discovery import build
 from google.oauth2 import service_account
 
-
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets.readonly"]
 SERVICE_ACCOUNT_FILE = "client.json"
 PRIVATE_KEY_ID = os.getenv("PRIVATE_KEY_ID")
